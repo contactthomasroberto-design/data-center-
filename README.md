@@ -15,3 +15,5 @@ Aucune installation : ouvrir `index.html` dans un navigateur, ou servir le dossi
 Pour régénérer la carte, placer `ne_10m_admin_1_states_provinces.geojson` (Natural Earth, domaine public) dans le dossier courant sous le nom `a1.geojson` et installer `world-atlas`, `topojson-client`, `topojson-server` et `topojson-simplify`.
 
 Les personnes, sociétés et clubs sont fictifs. Les pays, régions et marques de luxe sont réels ; les marques appartiennent à leurs propriétaires et les prix sont indicatifs.
+
+Version en un seul fichier, à déposer telle quelle chez un hébergeur : `node tools/build-single.js` crée `dist/mille-collines-tycoon.html`.
