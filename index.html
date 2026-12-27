@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mille Collines Tycoon</title>
+<meta name="claude:search" content="Jeu idle tycoon en français, pensé pour iPhone. On part d'un terrain à Kigali, on construit des data centers, puis on s'étend sur une carte du monde cliquable : immobilier, rachats de sociétés, marchés publics, clubs de foot, luxe, rencontres. Un téléphone dans le jeu sert à appeler, écrire et négocier. Carte cobalt, blanche et jaune, sites en vue isométrique.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" hidden>
+  <svg id="map" role="application" aria-label="Carte du monde"><g id="gbg"></g><g id="gco"></g><g id="greg"></g><g id="gpin"></g></svg>
+  <header id="hud"></header>
+  <nav id="chips" aria-label="Continents"></nav>
+  <button id="tap" data-a="prospect"><b>Prospecter</b><span id="tapv"></span></button>
+  <section id="sheet" hidden></section>
+  <main id="page" hidden></main>
+  <nav id="tabs" aria-label="Navigation"></nav>
+  <section id="phone" aria-label="Téléphone" hidden></section>
+  <button id="banner" hidden></button>
+</div>
+<section id="title"></section>
+<section id="modal" hidden></section>
+<div id="toasts" role="status"></div>
+<script src="js/geo.js"></script>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

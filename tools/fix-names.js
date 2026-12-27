@@ -1,0 +1,3 @@
+const fs=require('fs'),p=require('path').join(__dirname,'../js/geo.js');let s=fs.readFileSync(p,'utf8');
+const m={"Territoire de la capitale fédérale du Nigeria":"Abuja","Fédéral":"Brasília","Nations":"Régions du Sud","Du Caire":"Le Caire","De Kafr el-Cheik":"Kafr el-Cheikh","Noursoultan":"Astana","Région Doukkala Abda":"Doukkala-Abda","Territoire de la capitale australienne":"Canberra","Haut Ghana oriental":"Haut-Ghana oriental","Monaco-Ville":"Monaco","Provence-Alpes-Côte-d'Azur":"Provence-Alpes-Côte d'Azur","Nassarawa":"Nasarawa","Territoire de Pondichéry":"Pondichéry"};
+for(const k in m)s=s.split('["'+k+'",').join('["'+m[k]+'",');fs.writeFileSync(p,s)
